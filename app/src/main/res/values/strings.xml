@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Sajidur Pro</string>
+    <string name="brand_full">SAJIDUR PRO</string>
+    <string name="brand_subtitle">VIDEO EDITOR</string>
+    <string name="create_new_project">Create New Project</string>
+    <string name="import_video">Import Video</string>
+    <string name="import_photos">Import Photos</string>
+    <string name="recent_projects">Recent Projects</string>
+    <string name="action_export">Export</string>
+    <string name="mic_permission_rationale">Microphone access is needed to record studio voiceovers directly onto your timeline.</string>
+</resources>

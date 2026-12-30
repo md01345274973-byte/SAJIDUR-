@@ -1,0 +1,6 @@
+{
+  "name": "Sajidur Pro",
+  "description": "Professional dark-studio Android video editor with multi-track timeline, color grading, VFX, AI background tools, audio mixing, and real MP4 export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
